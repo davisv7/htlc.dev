@@ -3,10 +3,12 @@ title: "about"
 date: 2026-12-04
 ---
 
-i build around bitcoin and lightning. recent / current things:
+i'm a lightning network researcher, a software engineer, and a beekeeper.
 
-- porting the lnbits hardware wallet firmware to the T-Display S3 AMOLED
-- a slice-based software factory for coordinating agents on my own projects
+recent / current things:
+
+- porting the lnbits hardware wallet firmware to the T-Display S3 AMOLED ([pr #35](https://github.com/lnbits/hardware-wallet/pull/35))
+- webmaster for the [rutherford county beekeepers association](https://rutherfordcountybeekeepers.com/)
 - a phone farm for driving mobile apps programmatically
 
 elsewhere:
