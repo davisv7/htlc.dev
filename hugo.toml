@@ -1,0 +1,35 @@
+baseURL = "https://htlc.dev/"
+locale = "en-us"
+title = "htlc.dev"
+theme = "terminal"
+pagination.pagerSize = 10
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[params]
+  contentTypeName = "posts"
+  showMenuItems = 2
+  fullWidthTheme = false
+  centerTheme = true
+  showLastUpdated = false
+  subtitle = "notes on bitcoin, lightning, and whatever else"
+  keywords = "bitcoin, lightning, htlc, hardware wallets"
+  readMore = "read more"
+  readOtherPosts = "read other posts"
+
+  [params.logo]
+    logoText = "htlc.dev"
+    logoHomeLink = "/"
+
+[menu]
+  [[menu.main]]
+    identifier = "about"
+    name = "about"
+    url = "/about"
+    weight = 1
+  [[menu.main]]
+    identifier = "posts"
+    name = "posts"
+    url = "/posts"
+    weight = 2
