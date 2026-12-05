@@ -1,7 +1,7 @@
 ---
 title: "dynamic lightning addresses on your own domain"
 date: 2026-12-05
-draft: false
+draft: true
 ---
 
 a lightning address looks like an email — `alice@htlc.dev` — and the
