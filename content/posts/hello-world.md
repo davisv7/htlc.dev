@@ -1,6 +1,6 @@
 ---
 title: "hello, world"
-date: 2026-12-04
+date: 2026-12-04T10:00:00-05:00
 draft: false
 ---
 
