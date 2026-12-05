@@ -19,12 +19,8 @@ address of its own — `awesomemyth734@walletofsatoshi.com` — and i just
 reused its callback url from my own domain. zero added fees, zero infra,
 custodial, and *that's fine for this*. i'm receiving tips, not holding
 anyone else's money and not running a business. the upside is bounded,
-so the downside should be too. connecting my own node to a publicly
-advertised address means every stranger on the internet is probing an
-endpoint that shares state with hardware-wallet experiments, firmware
-flashes, and whatever is currently plugged into the dev box with
-alligator clips. hosted custodial caps the loss at "what's in the wos
-account" — the right shape for a tip jar.
+so the downside should be too. hosted custodial caps the loss at
+"what's in the wos account" — the right shape for a tip jar.
 
 the problem shows up the moment you want more than one name. static
 files don't do wildcards — i'd have to pre-commit every handle anyone
