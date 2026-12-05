@@ -1,0 +1,7 @@
+/.well-known/lnurlp/*
+  Content-Type: application/json
+  Access-Control-Allow-Origin: *
+
+/lnurlp.json
+  Content-Type: application/json
+  Access-Control-Allow-Origin: *
