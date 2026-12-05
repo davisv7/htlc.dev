@@ -2,8 +2,10 @@
   "name": "htlc-dev",
   "compatibility_date": "2026-01-01",
   "send_metrics": false,
+  "main": "src/worker.js",
   "assets": {
     "directory": "./public",
+    "binding": "ASSETS",
     "not_found_handling": "404-page"
   }
 }
