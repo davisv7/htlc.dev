@@ -36,25 +36,8 @@ out of the url, injects it into the lnurl-pay metadata string, and
 returns a fresh json response. about twenty lines of javascript. the
 free tier covers 100k requests a day — more than this will ever need.
 
-the same worker still serves the hugo site. "workers static assets"
-lets one deployment handle dynamic routes and static files side by
-side, so i didn't have to migrate twice. and the surface area once you
-have this primitive is wide:
+it's free, it works, and it can be extended.
 
-- nip-05 nostr verification at a sibling well-known path
-- per-name routing to different backends (tips to wos, business to lnbits)
-- webhook on every lookup
-- allowlists and rate limits
-- og image generation, a view counter
+---
 
-all of it the same function, same deploy.
-
-the shape i'd point any lightning developer at, at least for personal
-infra:
-
-- **custodial wallet** for the sats
-- **worker** in front of your domain for the lookups
-- **static site** served off the same worker
-
-it's free, it keeps working after you reboot the dev box, and it leaves
-room to swap any one piece out later without touching the others.
+**try it** — send a sat to `anything@htlc.dev`. pick a name.
