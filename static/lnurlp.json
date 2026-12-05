@@ -1,0 +1,10 @@
+{
+  "callback": "https://livingroomofsatoshi.com/api/v1/lnurl/payreq/1c35d9f5-767a-4dc2-a66d-06db259a7116",
+  "maxSendable": 100000000000,
+  "minSendable": 1000,
+  "metadata": "[[\"text/plain\",\"Pay to htlc.dev\"],[\"text/identifier\",\"pay@htlc.dev\"]]",
+  "commentAllowed": 255,
+  "tag": "payRequest",
+  "allowsNostr": true,
+  "nostrPubkey": "be1d89794bf92de5dd64c1e60f6a2c70c140abac9932418fee30c5c637fe9479"
+}
