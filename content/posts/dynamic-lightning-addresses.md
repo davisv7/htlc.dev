@@ -1,7 +1,7 @@
 ---
 title: "dynamic lightning addresses on your own domain"
 date: 2026-12-05
-draft: true
+draft: false
 ---
 
 a lightning address looks like an email — `alice@htlc.dev` — and the
@@ -40,4 +40,4 @@ it's free, it works, and it can be extended.
 
 ---
 
-**try it** — send a sat to `anything@htlc.dev`. pick a name.
+**try it** — send a sat to `anything@htlc.dev`.
