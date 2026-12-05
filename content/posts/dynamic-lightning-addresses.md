@@ -4,6 +4,9 @@ date: 2026-12-05
 draft: false
 ---
 
+making `pay@htlc.dev` work is one static file. making *every* name
+work — `alice`, `bob`, anything — takes one more piece.
+
 a lightning address looks like an email — `alice@htlc.dev` — and the
 protocol is just a two-step http dance. the sender's wallet fetches a
 json blob at `https://htlc.dev/.well-known/lnurlp/alice`, pulls a
