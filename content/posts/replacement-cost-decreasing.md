@@ -33,7 +33,6 @@ about $180 a year, which is the cheapest jotform annual plan.
 
 the gap between "i'd like to build that" and "i did build that"
 collapsed. a year ago, saving the club $180 would have taken me a
-few days of reading docs i hadn't touched before. tonight it took
-six hours.
+few ~~days~~ weeks. tonight it took six hours.
 
 what can i do to make $180 in six hours?
