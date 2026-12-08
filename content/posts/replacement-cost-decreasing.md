@@ -1,7 +1,7 @@
 ---
 title: "replacement cost, decreasing"
 date: 2026-12-08
-draft: true
+draft: false
 ---
 
 four days ago i [shipped the bee school page with jotform]({{< ref
