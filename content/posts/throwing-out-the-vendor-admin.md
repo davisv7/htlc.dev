@@ -18,6 +18,8 @@ sixty-four http endpoints compiled in. the ui uses thirty-five. the
 other one hundred and twenty-nine are there, wired up, functional, and
 unreachable through anything verizon shipped.
 
+![stock verizon admin login](https://raw.githubusercontent.com/davisv7/orbix/main/docs/screenshots/before-stock-login.png)
+
 a sample of what's hiding in the hundred-and-twenty-nine:
 
 - custom apn profiles. this is the config that tells the modem which
@@ -51,6 +53,8 @@ features plus everything the stock admin already did. the whole thing
 is about three thousand lines, runs in two megabytes of resident
 memory, and ships with a preact ui styled to look like a cisco linksys
 admin from 2004.
+
+![orbix home page](https://raw.githubusercontent.com/davisv7/orbix/main/docs/screenshots/after-orbix-home.png)
 
 the interesting work was in the middle. the puck's admin doesn't talk
 http straight to the modem. `goahead` is a thin shim that translates
@@ -96,3 +100,9 @@ goes away without a syscall.
 the whole hotspot now runs on software i wrote, on a device verizon
 sells, using features verizon buried. five dollars at a yard sale.
 fourteen features surfaced.
+
+![orbix wifi settings](https://raw.githubusercontent.com/davisv7/orbix/main/docs/screenshots/after-orbix-wifi.png)
+![orbix dns adblock](https://raw.githubusercontent.com/davisv7/orbix/main/docs/screenshots/after-orbix-adblock.png)
+![orbix backup/restore](https://raw.githubusercontent.com/davisv7/orbix/main/docs/screenshots/after-orbix-backup.png)
+
+the source is [on github](https://github.com/davisv7/orbix).
