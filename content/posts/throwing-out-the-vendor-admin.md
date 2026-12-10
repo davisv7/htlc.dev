@@ -1,7 +1,7 @@
 ---
 title: "the hundred and twenty-nine hidden endpoints"
 date: 2026-12-09T22:00:00-05:00
-draft: true
+draft: false
 ---
 
 this morning it was wireguard. the rest of the day i replaced the
