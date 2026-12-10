@@ -1,7 +1,7 @@
 ---
 title: "the most underpriced overpriced router"
 date: 2026-12-09
-draft: true
+draft: false
 ---
 
 i paid five dollars for this device at a yard sale. the orbic speed
