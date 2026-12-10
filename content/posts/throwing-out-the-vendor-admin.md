@@ -48,8 +48,9 @@ which of the capabilities you see, but the capabilities don't vanish
 because they picked no. they just need a different ui.
 
 so i wrote one. a small go server called `orbix-api` listens on port
-8080 and offers a clean rest interface for every one of those hidden
-features plus everything the stock admin already did. the whole thing
+80 in place of the vendor admin and offers a clean rest interface for
+every one of those hidden features plus everything the stock admin
+already did. the whole thing
 is about three thousand lines, runs in two megabytes of resident
 memory, and ships with a preact ui styled to look like a cisco linksys
 admin from 2004.
@@ -93,9 +94,9 @@ exit 0
 
 one line. when `cpe_daemon` tries to respawn goahead, the new process
 exits immediately, and the respawn loop winds down on its own. port 80
-is freed. a few megabytes of resident memory come back. the admin ui
-the vendor ships, the one thing they built this entire fence around,
-goes away without a syscall.
+comes free, orbix binds to it, and a few megabytes of resident memory
+come back. the admin ui the vendor ships, the one thing they built
+this entire fence around, goes away without a syscall.
 
 the whole hotspot now runs on software i wrote, on a device verizon
 sells, using features verizon buried. five dollars at a yard sale.

@@ -24,10 +24,9 @@ over, because once you've got a shell the whole linux distribution is
 sitting there asking what you'd like to do.
 
 i've been climbing. a running list of what the device can actually
-do, once you stop asking verizon for permission: an ssh server with
-real keys. a qr code of the wifi password so guests scan their phone
-instead of typing. a dns ad blocker. a usb console. this week's one
-was wireguard in the linux kernel.
+do: an ssh server with real keys. a qr code of the wifi password so
+guests scan their phone instead of typing. a dns ad blocker. a usb
+console. this week's one was wireguard in the linux kernel.
 
 there are easy ways to put wireguard on a thing like this. userspace
 implementations exist in rust and go, and either of them would've
@@ -71,9 +70,8 @@ locally-sensible fallback. you have to be the one who keeps asking
 what's in the shadow of the hard thing.
 
 so we kept going. half a day later there was an in-kernel wireguard
-module loaded on a hotspot verizon did not intend to ship with
-wireguard. it answers `wg show`. it routes packets. it costs fifty
-kilobytes.
+module loaded on the hotspot. it answers `wg show`. it routes
+packets. it costs fifty kilobytes.
 
 five-dollar hardware. twenty-dollar market price. a weekend of
 climbing. somewhere in there, more value than any of those numbers
