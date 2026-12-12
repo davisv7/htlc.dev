@@ -134,7 +134,7 @@ date: 2026-12-11
 </header>
 
 <p class="tagline">
-  Five years in payments and distributed systems, primarily on the Bitcoin Lightning Network. Built ML systems at Amboss that have since routed $16M+ in Lightning payments. Four research papers in applied ML for payment networks.
+  Five years in payments and distributed systems, primarily on the Bitcoin Lightning Network. Built ML systems at Amboss that have since routed $16M+ in Lightning payments. Four research papers and one U.S. patent in applied ML for payment networks.
 </p>
 
 <p class="print-link-row"><a class="print-link" href="/about/one-pager.html" rel="nofollow">looking for the one-pager?</a></p>
@@ -203,6 +203,15 @@ date: 2026-12-11
     <strong>V. Davis</strong>.
     <span class="ptitle">Learning a Scalable Algorithm for Improving Betweenness in the Lightning Network.</span>
     <span class="meta">4th International Conference on Blockchain Computing and Applications (BCCA 2022), San Antonio, TX, 2022. <a href="https://ieeexplore.ieee.org/document/9922233">ieeexplore.ieee.org/document/9922233</a>. Based on M.S. thesis.</span>
+  </li>
+</ul>
+
+<h2>Patents</h2>
+<ul class="pubs">
+  <li>
+    <strong>V. Davis</strong>, V. Singh, J. Shrader, A. Potdevin.
+    <span class="ptitle">Techniques for Identifying Optimal Routing Paths for Performing Transactions Between Nodes.</span>
+    <span class="meta">U.S. Patent <a href="https://patents.google.com/patent/US12732449B2/en">12,732,449 B2</a>, granted Sep 8, 2026. Assigned to Amboss Technologies Inc.</span>
   </li>
 </ul>
 
