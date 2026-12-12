@@ -22,6 +22,9 @@
   }
   #theme-toggle::before { content: "mode: "; opacity: 0.65; }
   #theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
+  @media (max-width: 684px) {
+    #theme-toggle { top: auto; bottom: 0.8em; right: 0.8em; }
+  }
   @media print { #theme-toggle { display: none; } }
 </style>
 <script>

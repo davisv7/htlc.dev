@@ -46,16 +46,25 @@ date: 2026-12-11
   .resume .contact span::before { content: ":: "; color: var(--accent); }
   .resume .tagline { margin: 1em 0 0.8em 0; font-size: 1em; padding: 0.6em 0.8em; background: var(--tagline-bg); border-left: 3px solid var(--accent); }
   .resume h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.6em;
     font-size: 1em;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.15em;
     margin: 1.5em 0 0.5em 0;
     color: var(--accent);
-    text-align: center;
   }
-  .resume h2::before { content: "═══════════════════ "; color: var(--rule); letter-spacing: -0.1em; }
-  .resume h2::after { content: " ═══════════════════"; color: var(--rule); letter-spacing: -0.1em; }
+  .resume h2::before,
+  .resume h2::after {
+    content: "";
+    flex: 1;
+    height: 0.35em;
+    background:
+      linear-gradient(var(--rule), var(--rule)) 0 0 / 100% 1px no-repeat,
+      linear-gradient(var(--rule), var(--rule)) 0 100% / 100% 1px no-repeat;
+  }
   .resume .role {
     display: flex;
     justify-content: space-between;
