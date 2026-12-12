@@ -19,7 +19,7 @@ layout: resume
   Five years in payments and distributed systems, primarily on the Bitcoin Lightning Network. Built ML systems at Amboss that have since routed $16M+ in Lightning payments. Four research papers and one U.S. patent in applied ML for payment networks.
 </p>
 
-<p class="print-link-row"><a class="print-link" href="/about/one-pager.html" rel="nofollow">looking for the one-pager?</a></p>
+<p class="print-link-row"><a class="print-link" href="/about/one-pager.pdf" rel="nofollow">looking for the one-pager?</a></p>
 
 <h2>Experience</h2>
 
