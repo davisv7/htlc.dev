@@ -1,3 +1,61 @@
 <!-- goatcounter: privacy-friendly analytics, no cookies, no IPs stored -->
 <script data-goatcounter="https://htlc.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+
+<!-- site-wide theme toggle: "mode: developer" / "mode: hiring manager" -->
+<style>
+  #theme-toggle {
+    position: fixed;
+    top: 0.8em;
+    right: 0.8em;
+    background: var(--background);
+    border: 1px solid color-mix(in srgb, var(--foreground) 22%, transparent);
+    color: color-mix(in srgb, var(--foreground) 55%, transparent);
+    font-family: inherit;
+    font-size: 0.85em;
+    padding: 0.3em 0.7em;
+    cursor: pointer;
+    z-index: 100;
+    line-height: 1;
+    letter-spacing: 0.05em;
+    transition: background-color 280ms ease, color 280ms ease, border-color 280ms ease;
+  }
+  #theme-toggle::before { content: "mode: "; opacity: 0.65; }
+  #theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
+  @media print { #theme-toggle { display: none; } }
+</style>
+<script>
+(() => {
+  const mount = () => {
+    const root = document.documentElement;
+    const toggle = document.createElement('button');
+    toggle.id = 'theme-toggle';
+    toggle.setAttribute('title', 'Click to switch');
+    document.body.appendChild(toggle);
+    const setTheme = (t) => {
+      root.setAttribute('data-theme', t);
+      toggle.textContent = t === 'dark' ? 'developer' : 'hiring manager';
+      toggle.setAttribute('aria-label', 'Switch to ' + (t === 'dark' ? 'hiring manager' : 'developer') + ' view');
+    };
+    setTheme(localStorage.getItem('theme') || 'dark');
+    toggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      setTheme(next);
+      localStorage.setItem('theme', next);
+      if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({
+          path: 'theme-toggle/' + next,
+          title: 'Theme toggle → ' + next,
+          event: true,
+        });
+      }
+    });
+  };
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', mount);
+  } else {
+    mount();
+  }
+})();
+</script>

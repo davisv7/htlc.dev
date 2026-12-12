@@ -1,72 +1,51 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Vincent Davis — Preview: Full Mono Terminal</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+---
+title: "about"
+date: 2026-12-11
+---
+
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<script data-goatcounter="https://htlc.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+
 <style>
-  :root, :root[data-theme="dark"] {
-    --bg: #1b1b1b;
-    --ink: #e8e4d9;
-    --sub: #8a8578;
-    --rule: #3a3833;
-    --accent: #d4a44a;
-    --tagline-bg: rgba(212, 164, 74, 0.09);
+  .resume {
+    --sub: color-mix(in srgb, var(--foreground) 55%, transparent);
+    --rule: color-mix(in srgb, var(--foreground) 22%, transparent);
+    --tagline-bg: color-mix(in srgb, var(--accent) 10%, transparent);
     --mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
-  }
-  :root[data-theme="light"] {
-    --bg: #f5f0e0;
-    --ink: #1a1a1a;
-    --sub: #665;
-    --rule: #b8a670;
-    --accent: #a85a0c;
-    --tagline-bg: rgba(184, 166, 112, 0.15);
-  }
-  html { -webkit-text-size-adjust: 100%; background: var(--bg); }
-  body {
     font-family: var(--mono);
-    color: var(--ink);
-    background: var(--bg);
-    max-width: 8.1in;
-    margin: 0.4in auto;
-    padding: 0 0.5in;
-    font-size: 10pt;
+    font-size: 0.833em;
     line-height: 1.5;
   }
-  header { margin-bottom: 0.6em; }
-  h1 { font-size: 15pt; font-weight: 700; margin: 0 0 0.2em 0; letter-spacing: 0.08em; }
-  #terminal-boot {
+  .resume header { margin-bottom: 0.6em; }
+  .resume h1 { font-size: 1.5em; font-weight: 700; margin: 0 0 0.2em 0; letter-spacing: 0.08em; }
+  .resume #terminal-boot {
     font-family: var(--mono);
     color: var(--sub);
-    font-size: 10pt;
+    font-size: 1em;
     margin: 0 0 0.8em 0;
     letter-spacing: 0;
     min-height: 1.5em;
   }
-  #terminal-boot .cursor {
+  .resume #terminal-boot .cursor {
     display: inline-block;
     width: 0.6ch;
-    height: 1em;
-    background: var(--ink);
-    vertical-align: text-bottom;
+    height: 0.9em;
+    background: var(--foreground);
+    vertical-align: middle;
     margin-left: 1px;
-    animation: blink 1s step-end infinite;
+    margin-bottom: 0.1em;
+    animation: resume-blink 1s step-end infinite;
   }
-  @keyframes blink { 50% { opacity: 0; } }
-  body.js-loading > *:not(#terminal-boot) { opacity: 0; }
-  body > *:not(#terminal-boot) { transition: opacity 400ms ease; }
-  .subtitle { font-size: 10pt; color: var(--sub); margin-bottom: 0.4em; }
-  .subtitle::before { content: ":: "; color: var(--accent); }
-  .contact { color: var(--sub); font-size: 9.5pt; margin-top: 0.5em; }
-  .contact span { display: block; }
-  .contact span::before { content: ":: "; color: var(--accent); }
-  .tagline { margin: 1em 0 0.8em 0; font-size: 10pt; padding: 0.6em 0.8em; background: var(--tagline-bg); border-left: 3px solid var(--accent); }
-  h2 {
-    font-size: 10pt;
+  @keyframes resume-blink { 50% { opacity: 0; } }
+  .resume.js-loading > *:not(#terminal-boot) { opacity: 0; }
+  .resume > *:not(#terminal-boot) { transition: opacity 400ms ease; }
+  .resume .subtitle { font-size: 1em; color: var(--sub); margin-bottom: 0.4em; }
+  .resume .subtitle::before { content: ":: "; color: var(--accent); }
+  .resume .contact { color: var(--sub); font-size: 0.95em; margin-top: 0.5em; }
+  .resume .contact span { display: block; }
+  .resume .contact span::before { content: ":: "; color: var(--accent); }
+  .resume .tagline { margin: 1em 0 0.8em 0; font-size: 1em; padding: 0.6em 0.8em; background: var(--tagline-bg); border-left: 3px solid var(--accent); }
+  .resume h2 {
+    font-size: 1em;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.15em;
@@ -74,79 +53,58 @@
     color: var(--accent);
     text-align: center;
   }
-  h2::before { content: "═══════════════════ "; color: var(--rule); letter-spacing: -0.1em; }
-  h2::after { content: " ═══════════════════"; color: var(--rule); letter-spacing: -0.1em; }
-  .role {
+  .resume h2::before { content: "═══════════════════ "; color: var(--rule); letter-spacing: -0.1em; }
+  .resume h2::after { content: " ═══════════════════"; color: var(--rule); letter-spacing: -0.1em; }
+  .resume .role {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
     margin-top: 0.9em;
   }
-  .role .title { font-weight: 700; font-size: 10pt; }
-  .role .title::before { content: "▸ "; color: var(--accent); }
-  .role .dates { color: var(--sub); font-size: 9.5pt; }
-  .role .dates::before { content: "["; color: var(--sub); }
-  .role .dates::after { content: "]"; color: var(--sub); }
-  .role-sub {
+  .resume .role .title { font-weight: 700; font-size: 1em; }
+  .resume .role .title::before { content: "▸ "; color: var(--accent); }
+  .resume .role .dates { color: var(--sub); font-size: 0.95em; }
+  .resume .role .dates::before { content: "["; color: var(--sub); }
+  .resume .role .dates::after { content: "]"; color: var(--sub); }
+  .resume .role-sub {
     color: var(--sub);
-    font-size: 9.5pt;
+    font-size: 0.95em;
     margin: 0.1em 0 0.3em 1.3em;
   }
-  ul { margin: 0.15em 0 0.3em 0; padding: 0; list-style: none; }
-  li { margin: 0.2em 0; padding-left: 2.5em; position: relative; }
-  li::before { content: "*"; position: absolute; left: 1.3em; color: var(--accent); font-weight: 700; }
-  .pubs li { margin: 0.4em 0; }
-  .pubs .ptitle { font-weight: 500; }
-  .pubs .meta { color: var(--sub); font-size: 9.5pt; }
-  .skills { display: grid; grid-template-columns: max-content 1fr; column-gap: 0.9em; row-gap: 0.25em; }
-  .skills p { display: contents; margin: 0; }
-  .skills .k { font-weight: 700; color: var(--accent); font-size: 9pt; text-transform: uppercase; letter-spacing: 0.1em; }
-  .skills .k::before { content: "["; }
-  .skills .k::after { content: "]"; }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  strong { color: var(--ink); font-weight: 700; }
-  #theme-toggle {
-    position: fixed;
-    top: 0.8em;
-    right: 0.8em;
-    background: transparent;
-    border: 1px solid var(--rule);
-    color: var(--sub);
-    font-family: var(--mono);
-    font-size: 9pt;
-    padding: 0.3em 0.7em;
-    cursor: pointer;
-    z-index: 10;
-    line-height: 1;
-    letter-spacing: 0.05em;
-    transition: color 150ms ease, border-color 150ms ease;
-  }
-  #theme-toggle::before { content: "mode: "; color: var(--sub); opacity: 0.65; }
-  #theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
+  .resume ul { margin: 0.15em 0 0.3em 2em; padding: 0; list-style: none; }
+  .resume li { margin: 0.2em 0; padding-left: 1em; position: relative; }
+  .resume ul li:not(:empty)::before { content: "-"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+  .resume ul.plain { margin-left: 0; }
+  .resume ul.plain li { padding-left: 1.3em; }
+  .resume ul.plain li:not(:empty)::before { content: "▸"; left: 0; }
+  .resume .pubs li { margin: 0.4em 0; }
+  .resume .pubs .ptitle { font-weight: 500; }
+  .resume .pubs .meta { color: var(--sub); font-size: 0.95em; }
+  .resume .skills { display: grid; grid-template-columns: max-content 1fr; column-gap: 0.9em; row-gap: 0.25em; }
+  .resume .skills p { display: contents; margin: 0; }
+  .resume .skills .k { font-weight: 700; color: var(--accent); font-size: 0.9em; text-transform: uppercase; letter-spacing: 0.1em; }
+  .resume .skills .k::before { content: "["; }
+  .resume .skills .k::after { content: "]"; }
+  .resume a { color: var(--accent); text-decoration: none; }
+  .resume a:hover { text-decoration: underline; }
+  .resume strong { color: var(--foreground); font-weight: 700; }
   @media print {
     :root, :root[data-theme="dark"], :root[data-theme="light"] {
-      --bg: #fff;
-      --ink: #111;
-      --sub: #555;
-      --rule: #999;
+      --background: #fff;
+      --foreground: #111;
       --accent: #a85a0c;
-      --tagline-bg: rgba(0, 0, 0, 0.04);
     }
-    body { margin: 0.4in; padding: 0; font-size: 9pt; background: #fff; color: #111; }
-    #theme-toggle { display: none; }
-    h2::before, h2::after { content: ""; }
+    body { background: #fff; color: #111; }
+    .resume h2::before, .resume h2::after { content: ""; }
   }
 </style>
-</head>
-<body class="js-loading">
 
-<button id="theme-toggle" aria-label="Switch view" title="Click to switch">developer</button>
+<div class="resume js-loading">
 
 <div id="terminal-boot">$ <span id="typed"></span><span class="cursor"></span></div>
 
 <header>
-  <h1>VINCENT_DAVIS</h1>
+  <h1>Vincent Davis</h1>
   <div class="subtitle">Senior Software Engineer</div>
   <div class="contact">
     <span><a href="tel:+18288176193">+1 (828) 817-6193</a></span>
@@ -287,45 +245,22 @@
 </div>
 
 <h2>Community</h2>
-<ul>
+<ul class="plain">
   <li>Treasurer and webmaster, <a href="https://rutherfordcountybeekeepers.com/">Rutherford County Beekeepers Association</a>.</li>
   <li>Member, Hopewell–Hollis Ruritan Club (rural civic service organization).</li>
 </ul>
 
-<script>
-// Theme toggle
-(() => {
-  const root = document.documentElement;
-  const toggle = document.getElementById('theme-toggle');
-  const setTheme = (t) => {
-    root.setAttribute('data-theme', t);
-    toggle.textContent = t === 'dark' ? 'developer' : 'hiring manager';
-    toggle.setAttribute('aria-label', 'Switch to ' + (t === 'dark' ? 'hiring manager' : 'developer') + ' view');
-  };
-  setTheme(localStorage.getItem('theme') || 'dark');
-  toggle.addEventListener('click', (e) => {
-    e.stopPropagation();
-    const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-    setTheme(next);
-    localStorage.setItem('theme', next);
-    if (window.goatcounter && window.goatcounter.count) {
-      window.goatcounter.count({
-        path: 'theme-toggle/' + next,
-        title: 'Theme toggle → ' + next,
-        event: true,
-      });
-    }
-  });
-})();
+</div>
 
+<script>
 // Terminal boot animation
 (() => {
   const text = 'whoami';
   const typed = document.getElementById('typed');
-  const body = document.body;
+  const resume = document.querySelector('.resume');
   const reveal = () => {
     typed.textContent = text;
-    body.classList.remove('js-loading');
+    resume.classList.remove('js-loading');
   };
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     reveal();
@@ -337,12 +272,10 @@
       typed.textContent += text[i++];
       setTimeout(type, 70 + Math.random() * 90);
     } else {
-      setTimeout(() => body.classList.remove('js-loading'), 350);
+      setTimeout(() => resume.classList.remove('js-loading'), 350);
     }
   };
   document.addEventListener('click', reveal, { once: true });
   setTimeout(type, 400);
 })();
 </script>
-</body>
-</html>

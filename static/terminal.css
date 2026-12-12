@@ -1,0 +1,27 @@
+/* Site-level palette override + light-mode support.
+   Loaded via the theme's `static/terminal.css` hook, which emits a <link>
+   tag after all bundled CSS — so these rules beat the theme's main.css
+   :root declaration. */
+
+:root,
+:root[data-theme="dark"] {
+  --background: #1a170f;
+  --foreground: #eceae5;
+  --accent: #eec35e;
+}
+
+:root[data-theme="light"] {
+  --background: #f8f3e3;
+  --foreground: #2a1f0f;
+  --accent: #a66a0e;
+}
+
+/* Scale the whole site 10%. All rem/em units downstream scale with this. */
+html {
+  font-size: 110%;
+}
+
+/* Smooth theme flip — makes the toggle "hit" rather than snap. */
+html, body {
+  transition: background-color 280ms ease, color 280ms ease;
+}

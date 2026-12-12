@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vincent Davis — Resume</title>
+<style>
+  @page { size: letter; margin: 0.5in; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: Charter, "Source Serif 4", Georgia, "Times New Roman", serif;
+    color: #111;
+    background: #fff;
+    max-width: 7.5in;
+    margin: 0.5in auto;
+    padding: 0 0.3in;
+    font-size: 10pt;
+    line-height: 1.32;
+  }
+  header { text-align: left; margin-bottom: 0.55em; }
+  h1 { font-size: 17pt; margin: 0 0 0.05em 0; font-weight: 700; letter-spacing: 0.01em; }
+  .subtitle { font-size: 10.5pt; color: #555; font-weight: 600; margin-bottom: 0.25em; }
+  .contact { color: #333; font-size: 9.5pt; }
+  .contact span { margin-right: 0.5em; }
+  .tagline { margin: 0.5em 0 0.55em 0; font-size: 10pt; }
+  h2 {
+    font-size: 9.5pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin: 0.9em 0 0.2em 0;
+    padding-bottom: 0.1em;
+    border-bottom: 1px solid #999;
+  }
+  .role { display: flex; justify-content: space-between; align-items: baseline; margin-top: 0.4em; }
+  .role .title { font-weight: 700; font-size: 10pt; }
+  .role .dates { color: #555; font-size: 9.5pt; }
+  .where { color: #555; font-size: 9.5pt; font-style: italic; margin-bottom: 0.1em; }
+  ul { margin: 0.1em 0 0.15em 1.1em; padding: 0; }
+  li { margin: 0.08em 0; }
+  .pubs { list-style: none; margin: 0.1em 0 0 0; padding: 0; }
+  .pubs li { margin: 0.12em 0; font-size: 9.8pt; }
+  .pubs .ptitle { font-style: italic; }
+  .pubs .venue { color: #555; }
+  .edu-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 9.8pt; margin: 0.15em 0; }
+  .edu-row .where { font-style: normal; color: #333; }
+  .skills { margin-top: 0.15em; }
+  .skills p { margin: 0.1em 0; font-size: 9.8pt; }
+  .skills .k { display: inline-block; min-width: 5.5em; font-weight: 700; color: #555; }
+  a { color: #111; text-decoration: none; }
+  @media print { body { margin: 0; padding: 0; } a { color: #111; } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Vincent Davis</h1>
+  <div class="subtitle">Senior Software Engineer</div>
+  <div class="contact">
+    <span>+1 (828) 817-6193</span>·
+    <span>vincentmdavis@protonmail.com</span>·
+    <span>github.com/davisv7</span>·
+    <span>Rutherfordton, NC</span>
+  </div>
+</header>
+
+<p class="tagline">
+  Five years in payments and distributed systems on the Bitcoin Lightning Network. Built ML systems at Amboss routing $16M+ in Lightning payments. Four peer-reviewed / arXiv papers in applied ML for payment networks.
+</p>
+
+<h2>Experience</h2>
+
+<div class="role">
+  <span class="title">Independent Software Engineer</span>
+  <span class="dates">Sep 2026 – Present</span>
+</div>
+<div class="where">Remote — Bitcoin operators and LLM agent systems</div>
+<ul>
+  <li>Built <strong>slice</strong>, a software factory running coding agents under systemd with Nix builds, Vault secrets, and Matrix-based coordination.</li>
+  <li>Built <strong>rolph</strong>, a phone-farm SDK and web control panel for leasing USB-attached Android devices.</li>
+  <li>Released <strong>eddy</strong>, a free circular-rebalancing service for Lightning Network node operators.</li>
+  <li>Wrote <strong>orbweaver</strong>, a daemon that probabilistically infers forwarded-payment destinations from local LN metadata.</li>
+  <li>Studied hardware-wallet internals after the Cold Card incident by porting Bitcoin wallet software to Nintendo 2DSXL, TI-84, and Lilygo T-Display S3 AMOLED (embedded C).</li>
+</ul>
+
+<div class="role">
+  <span class="title">Senior Data Scientist, Amboss Technologies</span>
+  <span class="dates">Jun 2023 – Feb 2026</span>
+</div>
+<div class="where">Nashville, TN (Remote)</div>
+<ul>
+  <li>Owned <strong>Hydro</strong>, the decision engine behind Magma's autonomous channel sales (replaced the manual user-pick flow).</li>
+  <li>Designed and shipped <strong>Intelligent Pathfinding</strong>, the routing engine that pays out Magma sellers over LN after escrow release.</li>
+  <li>Built the decision layer inside <strong>Rails</strong>, Amboss's LN yield product: a declarative state machine coordinating liquidity across 21 subscriber nodes at $5.5M peak AUM.</li>
+  <li>Implemented a GraphQL client driving node automation, liquidity purchasing, and network simulations.</li>
+  <li>Developed Airflow pipelines for ETL, model retraining, and network-reliability simulations on sampled network state.</li>
+</ul>
+
+<div class="role">
+  <span class="title">Software Developer, IBEX</span>
+  <span class="dates">Aug 2022 – Jun 2023</span>
+</div>
+<div class="where">Miami, FL (Remote)</div>
+<ul>
+  <li>Replaced a third-party on-chain payment processor with an in-house service (Bitcoin address generation, balance validation, transaction submission) days before the vendor shut down.</li>
+  <li>Implemented Lightning Addresses.</li>
+</ul>
+
+<h2>Publications</h2>
+<ul class="pubs">
+  <li><strong>V. Davis</strong>, E. Rossi, V. Singh. <span class="ptitle">Channel Balance Interpolation in the Lightning Network via Machine Learning.</span> <span class="venue">IEEE ICBC 2025, Pisa, Italy.</span></li>
+  <li>V. Singh, M. Khanzadeh, <strong>V. Davis</strong>, H. Rush, E. Rossi, J. Shrader, P. Lio'. <span class="ptitle">Bayesian Binary Search.</span> <span class="venue">Algorithms (MDPI), 2025.</span></li>
+  <li>H. Rush, <strong>V. Davis</strong>, S. Antonelli, V. Singh, J. Shrader, E. Rossi. <span class="ptitle">MPFlow: Learning Budgeted Max-Flow Optimization on the LN with Deep Graph RL.</span> <span class="venue">arXiv:2607.08703, 2026. Deployed in production; routing $16M+.</span></li>
+  <li><strong>V. Davis</strong>. <span class="ptitle">Learning a Scalable Algorithm for Improving Betweenness in the Lightning Network.</span> <span class="venue">IEEE BCCA 2022, San Antonio, TX. (M.S. thesis)</span></li>
+</ul>
+
+<h2>Education</h2>
+<div class="edu-row"><span class="title"><strong>M.S. Computer Science</strong>, University of Kentucky (GPA 3.89)</span><span class="dates">2019 – 2022</span></div>
+<div class="edu-row"><span class="where">Chaincode Labs Lightning Seminar (selective cohort program)</span><span class="dates">2020</span></div>
+<div class="edu-row"><span class="title"><strong>B.A. Computer Science · B.A. Mathematics</strong>, Berea College (GPA 3.63)</span><span class="dates">2015 – 2019</span></div>
+
+<h2>Skills</h2>
+<div class="skills">
+  <p><span class="k">Languages</span>Python, Go</p>
+  <p><span class="k">Backend</span>FastAPI, Flask, gRPC, GraphQL, RabbitMQ, Redis, PostgreSQL, SQLite, S3</p>
+  <p><span class="k">Data / ML</span>Pandas, NumPy, PyTorch, Deep Graph Library, Airflow, Memgraph</p>
+  <p><span class="k">Infra</span>Linux, Docker, Nix, systemd, Vault, Datadog</p>
+  <p><span class="k">Agents</span>LLM agent orchestration, harness engineering</p>
+</div>
+
+</body>
+</html>
