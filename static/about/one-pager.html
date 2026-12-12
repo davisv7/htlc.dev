@@ -60,6 +60,7 @@
     letter-spacing: 0.04em;
   }
   .print-btn:hover { background: #111; color: #fff; }
+  .print-btn-row { text-align: center; margin: 0.5em 0 1em 0; }
   @media print {
     @page { size: letter; margin: 0; }
     body { max-width: none; margin: 0; padding: 0.5in; }
@@ -79,7 +80,6 @@
     <span>github.com/davisv7</span>·
     <span>Rutherfordton, NC</span>
   </div>
-  <button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
 </header>
 
 <p class="tagline">
@@ -145,6 +145,8 @@
   <p><span class="k">Infra</span>Linux, Docker, Nix, systemd, Vault, Datadog</p>
   <p><span class="k">Agents</span>LLM agent orchestration, harness engineering</p>
 </div>
+
+<div class="print-btn-row"><button class="print-btn" onclick="window.print()">Print / Save as PDF</button></div>
 
 <script>
   if (new URLSearchParams(location.search).get('print') === '1') {
