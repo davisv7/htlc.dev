@@ -88,6 +88,22 @@ date: 2026-12-11
   .resume a { color: var(--accent); text-decoration: none; }
   .resume a:hover { text-decoration: underline; }
   .resume strong { color: var(--foreground); font-weight: 700; }
+  .resume .print-link {
+    display: inline-block;
+    margin: 0.3em 0 0.8em 0;
+    color: var(--accent);
+    font-size: 0.95em;
+    text-decoration: none;
+    border: 1px dashed color-mix(in srgb, var(--accent) 55%, transparent);
+    padding: 0.35em 0.8em;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .resume .print-link:hover {
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+    border-style: solid;
+    text-decoration: none;
+  }
   @media print {
     :root, :root[data-theme="dark"], :root[data-theme="light"] {
       --background: #fff;
@@ -96,6 +112,7 @@ date: 2026-12-11
     }
     body { background: #fff; color: #111; }
     .resume h2::before, .resume h2::after { content: ""; }
+    .print-link { display: none; }
   }
 </style>
 
@@ -117,6 +134,8 @@ date: 2026-12-11
 <p class="tagline">
   Five years in payments and distributed systems, primarily on the Bitcoin Lightning Network. Built ML systems at Amboss that have since routed $16M+ in Lightning payments. Four research papers in applied ML for payment networks.
 </p>
+
+<a class="print-link" href="/about/one-pager.html?print=1" rel="nofollow">looking for the one-pager?</a>
 
 <h2>Experience</h2>
 

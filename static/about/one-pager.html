@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <title>Vincent Davis — Resume</title>
 <style>
-  @page { size: letter; margin: 0.5in; }
   html { -webkit-text-size-adjust: 100%; }
   body {
     font-family: Charter, "Source Serif 4", Georgia, "Times New Roman", serif;
@@ -47,7 +46,26 @@
   .skills p { margin: 0.1em 0; font-size: 9.8pt; }
   .skills .k { display: inline-block; min-width: 5.5em; font-weight: 700; color: #555; }
   a { color: #111; text-decoration: none; }
-  @media print { body { margin: 0; padding: 0; } a { color: #111; } }
+  .print-btn {
+    display: inline-block;
+    margin: 0.5em 0 0.8em 0;
+    padding: 0.4em 0.9em;
+    border: 1px solid #333;
+    background: #fff;
+    color: #111;
+    font-family: inherit;
+    font-size: 10pt;
+    text-decoration: none;
+    cursor: pointer;
+    letter-spacing: 0.04em;
+  }
+  .print-btn:hover { background: #111; color: #fff; }
+  @media print {
+    @page { size: letter; margin: 0; }
+    body { max-width: none; margin: 0; padding: 0.5in; }
+    a { color: #111; }
+    .print-btn { display: none; }
+  }
 </style>
 </head>
 <body>
@@ -61,6 +79,7 @@
     <span>github.com/davisv7</span>·
     <span>Rutherfordton, NC</span>
   </div>
+  <button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
 </header>
 
 <p class="tagline">
@@ -127,5 +146,10 @@
   <p><span class="k">Agents</span>LLM agent orchestration, harness engineering</p>
 </div>
 
+<script>
+  if (new URLSearchParams(location.search).get('print') === '1') {
+    window.addEventListener('load', () => setTimeout(() => window.print(), 300));
+  }
+</script>
 </body>
 </html>
