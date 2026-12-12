@@ -1,0 +1,9 @@
+/* Site-level palette overrides. Matches the resume at /resume (same monospace
+   retrotech aesthetic). This file shadows the theme's placeholder of the same
+   name because Hugo's asset pipeline prefers the site over the theme. */
+
+:root {
+  --background: #1b1b1b;
+  --foreground: #e8e4d9;
+  --accent: #d4a44a;
+}
