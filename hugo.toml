@@ -8,6 +8,7 @@ pagination.pagerSize = 10
   unsafe = true
 
 [params]
+  amazonTag = "htlcdev-20"
   contentTypeName = "posts"
   showMenuItems = 2
   fullWidthTheme = false

@@ -1,0 +1,4 @@
+{{- $asin := .Get "asin" -}}
+{{- $text := .Get "text" | default "Amazon" -}}
+{{- $tag := site.Params.amazonTag -}}
+<a href="https://www.amazon.com/dp/{{ $asin }}?tag={{ $tag }}" rel="sponsored nofollow noopener" target="_blank">{{ $text }}</a>
