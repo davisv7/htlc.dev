@@ -18,8 +18,7 @@ nothing happened.
 the way through is one api call. `AccessibilityNodeInfo.performAction` with
 the `ACTION_SET_TEXT` argument. you hand the system accessibility service a
 reference to a node and a string, and the string ends up in the node's text
-buffer. no keystrokes. no imes. no filters. worked. that previously ate
-four password typings.
+buffer.
 
 the reason google cannot block this is talkback. that is the android screen
 reader. when a blind user fills a form, talkback is making the exact same
