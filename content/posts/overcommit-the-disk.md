@@ -4,7 +4,7 @@ date: 2026-12-21
 draft: false
 ---
 
-disks are getting expensive. i went looking for space i had already
+drives are getting expensive. i went looking for space i had already
 paid for and found a lot of it.
 
 my zfs pool was reserving the full size of every vm disk. a 2TB disk
